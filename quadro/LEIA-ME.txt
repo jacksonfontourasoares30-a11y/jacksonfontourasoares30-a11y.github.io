@@ -1,0 +1,32 @@
+QUADRO – como publicar e instalar no celular
+============================================
+
+Esta pasta é o app completo. Ele funciona offline depois da primeira abertura.
+
+1) PUBLICAR DE GRAÇA (escolha um)
+   a) Netlify Drop (mais fácil, pelo computador):
+      - Abra https://app.netlify.com/drop
+      - Arraste a pasta "quadro" inteira para a página.
+      - Pronto: ele te dá um link (dá para trocar o nome depois criando conta grátis).
+   b) GitHub Pages:
+      - Crie um repositório público, envie o conteúdo da pasta "quadro"
+        e ative Settings > Pages (branch main, pasta raiz).
+
+2) INSTALAR NO ANDROID
+   - Abra o link no Chrome do celular.
+   - Menu (3 pontinhos) > "Instalar app" (ou "Adicionar à tela inicial").
+   - O Quadro vira um app com ícone, abre em tela cheia e funciona sem internet.
+
+3) QUER UM ARQUIVO .APK?
+   - Com o app publicado, abra https://www.pwabuilder.com
+   - Cole o link do seu Quadro e escolha "Android" > gerar pacote.
+   - Ele entrega um .apk para instalar (e um pacote para a Play Store, se quiser).
+
+4) MODIFICAR
+   - Peça as mudanças ao Claude. Ele te entrega a pasta atualizada;
+     é só publicar de novo (arrastar no Netlify Drop do mesmo site).
+   - Importante: seus cartazes ficam salvos no aparelho, dentro do app.
+     Reinstalar ou limpar os dados do navegador apaga os cartazes.
+
+Licenças das bibliotecas usadas: Fabric.js (MIT), jsPDF (MIT), Lucide (ISC),
+qrcode-generator (MIT), ONNX Runtime Web (MIT), modelo U²-Net (Apache 2.0).
